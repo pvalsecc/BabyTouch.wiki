@@ -2,8 +2,9 @@ An Android toy game for babies starting from 14 months. Tested and approved by m
 
 It's in fact two games:
 
-A set of animals the baby can move around and that makes noises.
-A drawing board with multi-touch support and pressure sensitivity.
+1. A set of animals the baby can move around and that makes noises.
+1. A drawing board with multi-touch support and pressure sensitivity.
+
 For getting out of the game, press 3 times on the "back" button from the main screen.
 
 This game is made for tablets but works great on phones as well.
